@@ -1,0 +1,203 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+* {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  box-sizing: border-box;
+  padding: 0;
+}
+
+body {
+  width: 100%;
+  height: auto;
+}
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  height: auto;
+  color: #3674b5;
+}
+
+.logo {
+  margin-left: 2cm;
+}
+.Contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: -3.5cm;
+  padding: 25px;
+}
+.Contact > a {
+  margin-right: 23px;
+  font-size: 20px;
+  text-decoration: none;
+  margin-left: 0.5cm;
+}
+.Contact a > p {
+  color: #3674b5;
+}
+.Contact:hover p {
+  color: #88bef8;
+}
+.Contact > i {
+  font-size: 20px;
+  margin-left: 0.5cm;
+  cursor: pointer;
+}
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background-color: #3674b5;
+  padding: 2rem;
+  gap: 1.5cm;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar a {
+  text-decoration: none;
+  font-size: 20px;
+  color: rgb(230, 221, 221);
+}
+
+/* making dropdown */
+.dropdown {
+  position: relative;
+}
+
+.btndrop {
+  border: none;
+  cursor: pointer;
+}
+.btndrop a {
+  text-decoration: none;
+  font-size: 20px;
+  color: rgb(230, 221, 221);
+}
+.btndrop i {
+  margin-left: 0.2cm;
+  color: rgb(230, 221, 221);
+}
+.dropdownitem {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  color: #3674b5;
+  font-size: 16px;
+}
+.dropdownitem p:nth-child(1) {
+  border: none;
+  border-radius: 5px;
+  padding: 15px;
+}
+.dropdownitem p:nth-child(2) {
+  border: none;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.dropdownitem a:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdownitem {
+  display: block;
+}
+
+.dropdownitem p:hover {
+  background-color: #3674b5;
+  color: rgb(230, 221, 221);
+}
+/* this is the end of the dropdown menu */
+.sliding-img > img {
+  height: 70vh;
+  width: 100%;
+  object-fit: cover;
+}
+.main-menu {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1cm;
+  flex-wrap: wrap;
+  margin-top: 2cm;
+}
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  font-size: 20px;
+  border: 1px solid;
+  padding: 20px;
+  border-radius: 10px;
+  border: none;
+  width: 25%;
+  color: #3674b5;
+}
+.item:hover {
+  background-color: #005aba;
+  color: rgb(230, 221, 221);
+  transition: 0.8s;
+  box-shadow: 0px 0px 10px 0px rgba(6, 6, 6, 0.2);
+  transform: translateY(-5px);
+}
+
+.item > i {
+  font-size: 50px;
+}
+.enroll {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 2cm;
+}
+.item-enroll {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  font-size: 20px;
+  border: 1px solid;
+  padding: 16px;
+  border-radius: 10px;
+  border: none;
+  width: 8cm;
+  color: white;
+  cursor: pointer;
+  background-color: rgb(197, 31, 31);
+}
+.item-enroll > i {
+  font-size: 40px;
+}
+.item-enroll:hover {
+  background-color: #005aba;
+  color: rgb(230, 221, 221);
+  transition: 0.8s;
+  box-shadow: 0px 0px 10px 0px rgba(6, 6, 6, 0.2);
+  transform: translateY(-5px);
+}
+.main-img {
+  width: 100%;
+  height: 80vh;
+  margin-top: 2cm;
+}
+.main-img > img {
+  width: 70%;
+  height: 100%;
+  object-fit: cover;
+  display: flex;
+  margin: auto;
+}
